@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyCircle — Focused Group Learning Platform</title>
+  <meta name="description" content="Study in focused circles, not noisy groups. StudyCircle is the premium collaborative study platform for students — with AI summaries, topic-locked sessions, and long-term study groups.">
+  <meta name="theme-color" content="#080c14">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css?v=5">
+  <link rel="stylesheet" href="css/base.css?v=5">
+  <link rel="stylesheet" href="css/components.css?v=5">
+  <link rel="stylesheet" href="css/layout.css?v=5">
+
+  <!-- Inline critical styles -->
+  <style>
+    #app { min-height: 100vh; }
+    /* Create session special button */
+    .nav-create-btn {
+      background: rgba(59,130,246,0.08) !important;
+      border-color: rgba(59,130,246,0.2) !important;
+      color: var(--accent-blue) !important;
+      font-weight: 700 !important;
+      margin-top: 4px;
+    }
+    .nav-create-btn:hover {
+      background: rgba(59,130,246,0.16) !important;
+      border-color: rgba(59,130,246,0.4) !important;
+      box-shadow: 0 0 16px rgba(59,130,246,0.15);
+    }
+    /* Page transitions */
+    #pageContent > * { animation: fadeIn 0.3s ease both; }
+    /* Mobile show menu button */
+    @media(max-width:768px) { .mobile-menu-btn { display:flex !important; } }
+    /* Session room full height */
+    .session-room { min-height: calc(100vh - 60px); }
+    /* Tooltip for session card */
+    .card-hover { cursor: default; }
+    /* Ensure no FOUC */
+    body { visibility: visible; }
+  </style>
+</head>
+<body>
+
+<!-- Noise texture overlay -->
+<div class="noise-overlay"></div>
+
+<!-- Toast notifications -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- App root -->
+<div id="app">
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg-primary)">
+    <div style="text-align:center">
+      <div style="font-size:2.5rem;margin-bottom:12px;animation:float 2s ease-in-out infinite">◎</div>
+      <div style="font-size:1rem;font-weight:600;color:var(--text-secondary)">Loading StudyCircle...</div>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts: data first, then components, then pages, then app -->
+<script src="js/data.js?v=5"></script>
+<script src="js/components/timer.js?v=5"></script>
+<script src="js/components/sidebar.js?v=5"></script>
+<script src="js/pages/landing.js?v=5"></script>
+<script src="js/pages/auth.js?v=5"></script>
+<script src="js/pages/dashboard.js?v=5"></script>
+<script src="js/pages/sessions.js?v=5"></script>
+<script src="js/pages/live-session.js?v=5"></script>
+<script src="js/pages/ai-summary.js?v=5"></script>
+<script src="js/pages/groups.js?v=5"></script>
+<script src="js/pages/history.js?v=5"></script>
+<script src="js/pages/institute.js?v=5"></script>
+<script src="js/pages/profile.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
+
+</body>
+</html>
